@@ -4,6 +4,7 @@
     "slug": "basics-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "backgroundColor": "#5424bd",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
@@ -19,6 +20,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
   }
 }
